@@ -38,8 +38,12 @@ class _MyHomePageState extends State<MyHomePage> {
                   padding: EdgeInsets.all(15),
                   child: Text(
                       "Learn Flutter the fun way!",
-                      style: TextStyle(color: Colors.white)
-                  )),
+                      style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 24
+                      )
+                  )
+              ),
               Padding(
                   padding: EdgeInsets.all(15),
                   child: OutlinedButton(onPressed: () => {}, child: Text("Press me", style: TextStyle(color: Colors.white),))),
